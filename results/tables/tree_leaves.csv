@@ -1,0 +1,9 @@
+rule,predicted,train_n,train_dropout_rate,test_n,test_dropout_rate
+Curricular units 1st sem (approved) <= 4.50 AND Curricular units 1st sem (approved) <= 2.50 AND Curricular units 1st sem (enrolled) <= 0.50,At risk,146,0.384,34,0.618
+Curricular units 1st sem (approved) <= 4.50 AND Curricular units 1st sem (approved) <= 2.50 AND Curricular units 1st sem (enrolled) > 0.50,At risk,665,0.848,160,0.838
+Curricular units 1st sem (approved) <= 4.50 AND Curricular units 1st sem (approved) > 2.50 AND Tuition fees up to date <= 0.50,At risk,81,0.901,24,0.958
+Curricular units 1st sem (approved) <= 4.50 AND Curricular units 1st sem (approved) > 2.50 AND Tuition fees up to date > 0.50,At risk,467,0.34,130,0.323
+Curricular units 1st sem (approved) > 4.50 AND Tuition fees up to date <= 0.50 AND Curricular units 1st sem (grade) <= 12.19,At risk,53,0.868,14,0.786
+Curricular units 1st sem (approved) > 4.50 AND Tuition fees up to date <= 0.50 AND Curricular units 1st sem (grade) > 12.19,At risk,64,0.484,17,0.353
+Curricular units 1st sem (approved) > 4.50 AND Tuition fees up to date > 0.50 AND Age at enrollment <= 22.50,Not at risk,1596,0.08,386,0.08
+Curricular units 1st sem (approved) > 4.50 AND Tuition fees up to date > 0.50 AND Age at enrollment > 22.50,Not at risk,467,0.173,120,0.133

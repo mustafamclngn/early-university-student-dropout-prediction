@@ -1,0 +1,22 @@
+|--- Curricular units 1st sem (approved) <= 4.50
+|   |--- Curricular units 1st sem (approved) <= 2.50
+|   |   |--- Curricular units 1st sem (enrolled) <= 0.50
+|   |   |   |--- class: 1
+|   |   |--- Curricular units 1st sem (enrolled) >  0.50
+|   |   |   |--- class: 1
+|   |--- Curricular units 1st sem (approved) >  2.50
+|   |   |--- Tuition fees up to date <= 0.50
+|   |   |   |--- class: 1
+|   |   |--- Tuition fees up to date >  0.50
+|   |   |   |--- class: 1
+|--- Curricular units 1st sem (approved) >  4.50
+|   |--- Tuition fees up to date <= 0.50
+|   |   |--- Curricular units 1st sem (grade) <= 12.19
+|   |   |   |--- class: 1
+|   |   |--- Curricular units 1st sem (grade) >  12.19
+|   |   |   |--- class: 1
+|   |--- Tuition fees up to date >  0.50
+|   |   |--- Age at enrollment <= 22.50
+|   |   |   |--- class: 0
+|   |   |--- Age at enrollment >  22.50
+|   |   |   |--- class: 0
