@@ -1,0 +1,10 @@
+feature_set,model,cv_F2,best_params
+ENROL,Naive Bayes,0.6076,"{'clf__var_smoothing': 1e-05, 'transform': 'passthrough'}"
+ENROL,Decision Tree,0.6649,"{'criterion': 'gini', 'max_depth': 5, 'min_samples_leaf': 50}"
+ENROL,Random Forest,0.6465,"{'max_depth': 8, 'max_features': 'sqrt', 'min_samples_leaf': 10}"
+EARLY,Naive Bayes,0.7084,"{'clf__var_smoothing': 1e-09, 'transform': 'PowerTransformer'}"
+EARLY,Decision Tree,0.7612,"{'criterion': 'gini', 'max_depth': 3, 'min_samples_leaf': 50}"
+EARLY,Random Forest,0.7573,"{'max_depth': None, 'max_features': 'sqrt', 'min_samples_leaf': 10}"
+FULL,Naive Bayes,0.7306,"{'clf__var_smoothing': 1e-09, 'transform': 'passthrough'}"
+FULL,Decision Tree,0.7835,"{'criterion': 'entropy', 'max_depth': 3, 'min_samples_leaf': 50}"
+FULL,Random Forest,0.7863,"{'max_depth': None, 'max_features': 'sqrt', 'min_samples_leaf': 10}"
